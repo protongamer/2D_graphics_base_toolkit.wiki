@@ -5,7 +5,7 @@
 
 
 1. [How to use functions](#How-to-use-functions)
-1. [How to use functions](#How-to-use-functions)
+1. [Sliders](#Sliders)
 1. [How to use functions](#How-to-use-functions)
 1. [How to use functions](#How-to-use-functions)
 1. [How to use functions](#How-to-use-functions)
@@ -46,36 +46,48 @@ delay(1000);//
 }
 ```
 
-### Sliders(X,Y,Middle X, Middle Y)
+### Sliders
 
 ```c
 int sliderY(int x, int y, int number);
 ```
-x : Horizontal position
-y : Vertical position
-number : Component's Number to avoid conflict
-return : int value between 0 and 100
+Variable | Description
+--- | --- 
+x | Horizontal position
+y | Vertical position
+number | Component's Number to avoid conflict
+return | int value between 0 and 100
+
 
 ```c
 int middleSliderY(int x, int y, int number);
 ```
-x : Horizontal position
-y : Vertical position
-number : Component's Number to avoid conflict
-return : int value between -50 and 50
+Variable | Description
+--- | --- 
+x | Horizontal position
+y | Vertical position
+number | Component's Number to avoid conflict
+return | int value between -50 and 50
+
 
 ```c
 int sliderX(int x, int y, int number);
 ```
-x : Horizontal position
-y : Vertical position
-number : Component's Number to avoid conflict
-return : int value between 0 and 100
+Variable | Description
+--- | --- 
+x | Horizontal position
+y | Vertical position
+number | Component's Number to avoid conflict
+return | int value between 0 and 100
+
 
 ```c
 int middleSliderX(int x, int y, int number);
 ```
-x : Horizontal position
-y : Vertical position
-number : Component's Number to avoid conflict
-return : int value between -50 and 50
+Variable | Description
+--- | --- 
+x | Horizontal position
+y | Vertical position
+number | Component's Number to avoid conflict
+return | int value between -50 and 50
+
