@@ -6,10 +6,8 @@
 
 1. [How to use functions](#How-to-use-functions)
 1. [Sliders](#Sliders)
-1. [How to use functions](#How-to-use-functions)
-1. [How to use functions](#How-to-use-functions)
-1. [How to use functions](#How-to-use-functions)
-1. [How to use functions](#How-to-use-functions)
+1. [Buttons](#Buttons)
+1. [Switches](#Switches)
 
 
 
@@ -91,3 +89,49 @@ y | Vertical position
 number | Component's Number to avoid conflict
 return | int value between -50 and 50
 
+### Buttons
+
+```c
+byte pushButton(int x, int y, int number);
+```
+Variable | Description
+--- | --- 
+x | Horizontal position
+y | Vertical position
+number | Component's Number to avoid conflict
+return | byte value between 0 and 1(like boolean)
+
+
+```c
+byte menuButton(int x, int y, String inputText, int number);
+```
+Variable | Description
+--- | --- 
+x | Horizontal position
+y | Vertical position
+inputText | Text that will be displayed on button
+number | Component's Number to avoid conflict
+return | byte value between 0 and 1(like boolean)
+
+### Switches
+
+```c
+byte Switch(int x, int y, int number);
+```
+Variable | Description
+--- | --- 
+x | Horizontal position
+y | Vertical position
+number | Component's Number to avoid conflict
+return | byte value between 0 and 1(like boolean)
+
+
+```c
+byte choiceSwitch(int x, int y, int number);
+```
+Variable | Description
+--- | --- 
+x | Horizontal position
+y | Vertical position
+number | Component's Number to avoid conflict
+return | byte value between 0 and 1(like boolean)
